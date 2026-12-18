@@ -22,6 +22,7 @@ Before starting my Ph.D., I completed my M.Sc. in Computer Science at Saarland U
 ## News {#news}
 
 <ul class="news">
+  <li><span class="news__date">Dec 2026</span> <span class="news__text"><em>Kite</em> accepted at NSDI 2027! See you in Providence!</span></li>
   <li><span class="news__date">Aug 2026</span> <span class="news__text">Back from an internship at Microsoft Research Cambridge &mdash; great to work with the team there. :)</span></li>
   <li><span class="news__date">Dec 2025</span> <span class="news__text"><em>OpenOptics</em> accepted at NSDI 2026!</span></li>
   <li><span class="news__date">Jul 2025</span> <span class="news__text"><em>Flare</em> accepted at SIGCOMM 2025!</span></li>
